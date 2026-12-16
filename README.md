@@ -17,5 +17,5 @@ This notebook highlights financial forecasting material that I taught during my 
 
 A personal exploration testing whether yesterday's biggest S&P 500 mover is worth buying. Each day the strategy puts $10 into the stock with the largest one-day gain (winner) or largest one-day loss (loser), enters at the next close and holds for 0 to 30 trading days, then compares the result with SPY and Treasury bills (BIL) traded on the same dates and with random-pick baselines. A rolling test repeats the backtest across monthly-shifted 6-month windows from 2010 to 2026 to see how often each version beats the market, and how that changes in up and down markets.
 
-*Example GARCH model, reproducible via [filler](filler)*  
+*Findings Output filler, reproducible via [filler](filler)*  
 <img src="filler" alt="filler" width="500">
